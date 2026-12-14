@@ -1,0 +1,6 @@
+[
+  { "id": "teacher-1", "name": "Demo Teacher", "email": "teacher@example.com", "role": "teacher" },
+  { "id": "student-1", "name": "Demo Student One", "email": "student1@example.com", "role": "student" },
+  { "id": "student-2", "name": "Demo Student Two", "email": "student2@example.com", "role": "student" },
+  { "id": "outsider-1", "name": "Not Enrolled", "email": "outsider@example.com", "role": "student" }
+]

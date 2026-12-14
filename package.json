@@ -1,0 +1,9 @@
+{
+  "name": "zoom-live-classes",
+  "private": true,
+  "description": "Run setup once, then dev to start backend (5000) and frontend (3000)",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev-all.mjs"
+  }
+}

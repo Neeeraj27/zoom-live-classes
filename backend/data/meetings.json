@@ -1,0 +1,44 @@
+[
+  {
+    "meetingNumber": "89712146892",
+    "title": "TITAN CLASS",
+    "startTime": "2026-12-14T07:29:31Z",
+    "duration": 45,
+    "hostUserIds": [
+      "teacher-1"
+    ],
+    "zoomHostUser": "me",
+    "participantUserIds": "*",
+    "passcode": "X1RdFf",
+    "createdBy": "teacher-1",
+    "createdAt": "2026-12-14T07:29:32.886Z"
+  },
+  {
+    "meetingNumber": "89419957307",
+    "title": "Spartan meet",
+    "startTime": "2026-12-14T07:48:00Z",
+    "duration": 60,
+    "hostUserIds": [
+      "teacher-1"
+    ],
+    "zoomHostUser": "me",
+    "participantUserIds": "*",
+    "passcode": "XV04a5",
+    "createdBy": "teacher-1",
+    "createdAt": "2026-12-14T07:46:34.128Z"
+  },
+  {
+    "meetingNumber": "84566497114",
+    "title": "Titan Class",
+    "startTime": "2026-12-14T07:52:00Z",
+    "duration": 45,
+    "hostUserIds": [
+      "teacher-1"
+    ],
+    "zoomHostUser": "me",
+    "participantUserIds": "*",
+    "passcode": "P0dcJN",
+    "createdBy": "teacher-1",
+    "createdAt": "2026-12-14T07:51:21.472Z"
+  }
+]
